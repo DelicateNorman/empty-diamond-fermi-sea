@@ -1,0 +1,14 @@
+radius 1 [-537059598850, -537059598849] in 10^-12
+radius 2 [-535314627571, -535314627570] in 10^-12
+radius 4 [-534931582425, -534931582424] in 10^-12
+radius 8 [-534927767566, -534927767565] in 10^-12
+radius 16 [-534982773311, -534982773310] in 10^-12
+radius 32 [-535027136484, -535027136483] in 10^-12
+radius 64 [-535054088730, -535054088729] in 10^-12
+fourteen shifted bounds rejected
+n^ 1 2*H - 2*L/3 + 8*U - 2*V/3 - 4*Z - 1
+n^ 2 4*V - 4
+n^ 3 8*V/3 - 8/3
+shift to N=2n+1 passed
+angular integration and site determinants passed at four radii
+36 direct beta moment matrices passed
